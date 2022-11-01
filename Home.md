@@ -4,11 +4,6 @@ This wiki will be used to link to external projects and repositories that are re
 
 There may be some overlap with content that is within the TTRPGShare, and what is listed on the [**Obsidian TTRPG Hub**](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/for+TTRPG).
 
-## Testing Area
-
-H2 Would represent new pages
-H3, H2 Headers
-
 ## Getting Started
 ### Get Help
 ### Core Plugins
@@ -26,6 +21,10 @@ H3, H2 Headers
 
 
 
+## Testing Area Notes
 
+H2 represents new pages
+H3 represents H2 Headers
+Links and summary of the "link" would go in under the H2 and maybe a H3 in a yet to be determined way. 
 
 
