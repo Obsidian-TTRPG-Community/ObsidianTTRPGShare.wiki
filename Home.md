@@ -8,10 +8,12 @@ There may be some overlap with content that is within the TTRPGShare, and what i
 ### Get Help
 ### Core Plugins
 ### Themes
-## Plugins
+## Plugins and Snippets
 ### Inventory Management
 ### Note Management
 ### Statblocks
+- [Obsidian-TTRPG-Statblocks](https://github.com/valentine195/obsidian-5e-statblocks)
+#### Obsidian TTRPG Statblocks
 ## External Tools
 ## Vaults
 ### Dungeons and Dragons
