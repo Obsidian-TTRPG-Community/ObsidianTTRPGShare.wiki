@@ -1,3 +1,6 @@
-Welcome to the ObsidianTTRPGShare wiki!
+Welcome to the ObsidianTTRPGShare resource wiki!
 
-Test Test Test
+This wiki will be used to link to external projects and repositories that are recommended for Obsidian TTRPG users. It may also include external tools that are unrelated to Obsidian, but that can help out in niche situations. 
+
+There may be some overlap with content that is within the TTRPGShare, and what is listed on the [**Obsidian TTRPG Hub**](https://publish.obsidian.md/hub/04+-+Guides%2C+Workflows%2C+%26+Courses/for+TTRPG).
+
