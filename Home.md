@@ -1,4 +1,4 @@
-# Welcome to the ObsidianTTRPGShare resource wiki!
+# Welcome to the ObsidianTTRPGShare Resource Wiki!
 
 This wiki will be used to link to external projects and repositories that are recommended for Obsidian TTRPG users. It may also include external tools that are unrelated to Obsidian, but that can help out in niche situations. 
 
