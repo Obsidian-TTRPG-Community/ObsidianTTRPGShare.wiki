@@ -24,7 +24,9 @@ There may be some overlap with content that is within the TTRPGShare, and what i
 ## Testing Area Notes
 
 H2 represents new pages
+
 H3 represents H2 Headers
-Links and summary of the "link" would go in under the H2 and maybe a H3 in a yet to be determined way. 
+
+Links and summary of the "link" would go in under the H2, and maybe a H3 in a yet to be determined way. 
 
 
