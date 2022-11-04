@@ -27,10 +27,10 @@ Come join us in **#Tabletop-Games**, then check out all the other great channels
 
 **Summary**: Don't want to sign up for another account to participate in a community? The Reddit Obsidian Community may be your solution. Full disclosure, this option may change in the future. Additionally, the TTRPG presence is not as large here as it is on the Discord or the Forums. However, help can be found there as far as technical assistance. 
 
-## Recommended Settings
+## Obsidian Settings
 - Recommended obsidian settings
 
 
-## Recommended Core Plugins
+## Obsidian Core Plugins
 - Some recommended obsidian core plugins
 
