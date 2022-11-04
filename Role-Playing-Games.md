@@ -5,13 +5,11 @@ Here you can crosslink to resources that you placed on other parts of the Wiki, 
 
 
 
-***
-
 ## Pathfinder
 
 
 
-***
+
 
 ## Sectors Without Numbers
 
