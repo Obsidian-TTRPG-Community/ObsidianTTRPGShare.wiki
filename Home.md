@@ -6,7 +6,7 @@ There may be some overlap with content that is within the TTRPGShare, and what i
 
 For example, a layout file for the [**TTRPG Statblocks**](https://github.com/valentine195/obsidian-5e-statblocks) may be listed under the **[[Plugins -> Bestiary|Plugins#Bestiary]]** and under **[[Role Playing Games -> Pathfinder|Role Playing Games#Pathfinder]]**. 
 
-## Where to start?
+## Where to start? (Work in Progress)
 
 As this is a Master-List of resources, where you would start would mostly depend on where you began from. Are you a brand new user? Have you been working with Obsidian a while? Are you an advanced user but just getting into TTRPG? Consider these questions and compare them to the general guidelines in the table below. 
 
