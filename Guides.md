@@ -1,26 +1,14 @@
-Here you can find guides on how to put many of these different categories together. 
+Here you can find guides on how to put many of these different wonderful categories together into something that makes your Obsidian fun to work with. Scroll on down to find a category of your choice, pick a guide, and give it a whirl.
 
-For contributors, take note of the different format on this page. The rules on the [[Home|Home]] page for template and sorting do not apply. Instead, we'll want to lay out the content from _**beginner** to **advanced**_, and _**oldest** to **newest**_.
+## Contributors
+For contributors, take note of the different format on this page. The rules on the [[Home|Home]] page for template and sorting do not apply. Instead, we'll want to lay out the content:
+- _**Beginner** to **advanced**_
+- _**Oldest** to **newest**_. 
+- Dates in _YYYY-MM-DD_ format
 
-***
-
-**Vote your Style on Discord**
-
-## Style 1
-### Patreon
-- Josh's Playlist
-- Individual Videos
-### Youtube
-- Nicole's Stuff
-
-## Style 2
-### How to Set Up Templates
-- Josh's Video
-- Nicoles Video
-- Leah's Video
-
-***
 ## Video Guides
 ### Introductions to Obsidian
-[**Obsidian TTRPG Campaign Management - An Introduction**](https://www.youtube.com/watch?v=wCuoaRWUqlQ) by [**Josh Plunkett**](https://www.patreon.com/JPlunkett/)
+- _2021-12-01_ - [**Obsidian TTRPG Campaign Management - An Introduction**](https://www.youtube.com/watch?v=wCuoaRWUqlQ) by [**Josh Plunkett**](https://www.patreon.com/JPlunkett/)
+- _2022-10-21_ - [**Obsidian for Non-Coders _and no plugins_**](https://www.youtube.com/watch?v=5qRVquqRH0k) by [**Nicole van der Hoeven**](https://nicolevanderhoeven.com/)
+
 
