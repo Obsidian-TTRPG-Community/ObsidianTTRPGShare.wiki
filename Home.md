@@ -19,7 +19,7 @@ As this is a Master-List of resources, where you would start would mostly depend
 
 Anyone is allowed to edit this wiki and add their contributions. The TTRPGShare asks that you follow the conformation requirements listed below to make ongoing management easier. You are also encouraged to link to your own content here. 
 
-## Wiki Conformation Guidelines
+## Wiki Editing Guidelines
 ### Categories
 
 Content can be added into multiple categories, but we do request it be limited to 2. If it can fit more than 2, consider adding it to a "**[[All But the Cursed Gems|Plugins#All But the Cursed Gems]]**" or its relevant equivalents. 
