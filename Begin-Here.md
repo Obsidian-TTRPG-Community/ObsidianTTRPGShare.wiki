@@ -31,6 +31,6 @@ Come join us in **#Tabletop-Games**, then check out all the other great channels
 - Recommended obsidian settings
 
 
-## Core Plugins
--Some recommended obsidian core plugins
+## Recommended Core Plugins
+- Some recommended obsidian core plugins
 
