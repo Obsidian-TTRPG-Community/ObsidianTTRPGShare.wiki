@@ -21,6 +21,6 @@ For contributors, take note of the different format on this page.
 
 ***
 ## Video Guides
-### Getting Started with Obsidian and TTRPG Campaign Management
+### Introductions to Obsidian
 [**Obsidian TTRPG Campaign Management - An Introduction**](https://www.youtube.com/watch?v=wCuoaRWUqlQ) by [**Josh Plunkett**](https://www.patreon.com/JPlunkett/)
 
