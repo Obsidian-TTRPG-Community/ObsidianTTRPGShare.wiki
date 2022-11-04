@@ -1,6 +1,12 @@
 ## Assistance
 
-Need assistance on Obsidian? A Plugin? A Snippet? TTRPG? Homework Direction? After Campaign Therapy? These are some of the places where you can get some assistance.
+Need assistance on Obsidian? A Plugin? A Snippet? TTRPG? Homework Direction? After Campaign Therapy? 
+
+These are some of the places where you can get some assistance.
+
+
+***
+
 
 **Name**: [**Obsidian Forums**](https://forum.obsidian.md/)
 
@@ -27,9 +33,13 @@ Come join us in **#Tabletop-Games**, then check out all the other great channels
 
 **Summary**: Don't want to sign up for another account to participate in a community? The Reddit Obsidian Community may be your solution. Full disclosure, this option may change in the future. Additionally, the TTRPG presence is not as large here as it is on the Discord or the Forums. However, help can be found there as far as technical assistance. 
 
+***
+
 ## Obsidian Settings
 - Recommended obsidian settings
 
+
+***
 
 ## Obsidian Core Plugins
 - Some recommended obsidian core plugins
