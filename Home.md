@@ -38,6 +38,8 @@ For contrast to increase readability and increase mobile and tablet click abilit
 
 Content should roughly follow this format in the example below, and separated by a horizontal break. An image can be included below your submission name and above the horizontal break. 
 
+***
+
 **Name**: [**Wording Definitions**](https://github.com/lizard-heart/obsidian-wordnik-definitions) by [**Henry Gustafson**](https://github.com/lizard-heart)
 
 **Summary**: Wordnik Definitions allows Obsidian to retrieve definitions from Wordnik.com (which maintains the largest dictionary of English words including slang words) and paste them into current or new notes. 
@@ -55,3 +57,5 @@ Content should roughly follow this format in the example below, and separated by
 Check your spelling and other basic grammar. Thanks! <3
 
 That's it. Fin. The end. Have at it!
+
+***
