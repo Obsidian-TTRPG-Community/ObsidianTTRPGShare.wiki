@@ -1,6 +1,8 @@
 Plugins! Plugins! Plugins! This is your place to list your recommended Obsidian Plugins!
 
-If a plugin can go into multiple categories, you are allowed to list it, but we do ask you limit it to twice. Any more, and you may want to consider listing it under the **Cursed Gem** category. 
+If a plugin can go into multiple categories, you are allowed to list it, but we do ask you limit it to **2** categories. 
+
+Any more, and you may want to consider listing it under the **Cursed Gem** category. 
 
 ## All But the Cursed Gems
 **Name**: [**Dataview**](https://github.com/blacksmithgu/obsidian-dataview) by [**Michael Brenan**](https://github.com/blacksmithgu]
