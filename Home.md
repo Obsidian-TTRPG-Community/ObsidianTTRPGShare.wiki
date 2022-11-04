@@ -22,11 +22,11 @@ Anyone is allowed to edit this wiki and add their contributions. The TTRPGShare 
 ## Wiki Conformation Guidelines
 ### Categories
 
-Content can be added into multiple categories, but we do request it be limited to 2. If it can fit more than 2, consider adding it to a "**[[Everything But the Cursed Gem|Plugins#Everything But the Cursed Gem]]**" or its relavent equivalents. 
+Content can be added into multiple categories, but we do request it be limited to 2. If it can fit more than 2, consider adding it to a "**[[All But the Cursed Gems|Plugins#All But the Cursed Gems]]**" or its relevant equivalents. 
 
 ### Sorting
 
-Headers should be added in **Alphabetical Order** underneath a relevant wiki category, _except_ when the header is meant to denote a piece of content that "does it all." See "**[[Everything But the Cursed Gem|Plugins#Everything But the Cursed Gem]]**".
+Headers should be added in **Alphabetical Order** underneath a relevant wiki category, _except_ when the header is meant to denote a piece of content that "does it all." See "**[[All But the Cursed Texts|Snippets#All But the Cursed Texts]]**".
 
 Content should be added under their respectful headers in **Alphabetical Order**, sorted from **A** to **Z**.
 
