@@ -1,6 +1,6 @@
 CSS Snippets are individual snippets that work on top of Obsidian to do something a bit... _extra_. You have a theme and you love everything about it, except that the smallest header is green. A snippet can change that. Snippets allow for greater customization and fluidity, and if you have joined the discord and taken a look at #Showcase-Notes or #Appearance, you'll have seen some fantastic stuff the Conjurers can do. 
 
-### Rules
+## Rules
 But Snippets can also be a source of headache and trouble if they are written improperly. Because of this, we're not allowing any linking of snippet repositories on this page. 
 
 - Please link to the individual snippet and/or snippet guide. 
