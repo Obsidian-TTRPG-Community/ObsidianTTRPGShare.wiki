@@ -1,7 +1,10 @@
-Here you can find guides on how to put many of these different wonderful categories together into something that makes your Obsidian fun to work with. Scroll on down to find a category of your choice, pick a guide, and give it a whirl.
+Here you can find guides on how to put many of these different wonderful categories together into something that makes your Obsidian fun to work with. 
+Scroll on down to find a category of your choice, pick a guide, and give it a whirl.
 
-## Contributors
-For contributors, take note of the different format on this page. The rules on the [[Home|Home]] page for template and sorting do not apply. Instead, we'll want to lay out the content:
+## Contribution Guidelines
+For Editors, take note of the different format on this page. 
+The rules on the [[Home|Home]] page for template and sorting do not apply. 
+Instead, we'll want to lay out the content:
 - _**Beginner** to **advanced**_
 - _**Oldest** to **newest**_ 
 - Dates in _YYYY-MM-DD_ format
