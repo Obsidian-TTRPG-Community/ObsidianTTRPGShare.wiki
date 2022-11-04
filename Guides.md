@@ -10,7 +10,7 @@
 
 
 ## Style 2
-### How to Do Set Up Templates
+### How to Set Up Templates
 - Josh's Video
 - Nicoles Video
 - Leah's Video
