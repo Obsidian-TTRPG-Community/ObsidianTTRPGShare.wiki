@@ -1,4 +1,4 @@
-## Almost Required
+## Everything But the Cursed Gem
 - Dataview
 ## Bestiary
 - 13th Age Statblocks
