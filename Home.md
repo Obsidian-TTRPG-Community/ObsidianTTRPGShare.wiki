@@ -8,34 +8,60 @@ Draft on the list below, and soon it'll be converted to pages.
 
 ## Getting Started
 ### Get Help
+- Link to discord, discourse, fb, etc
 ### Settings
+- Recommended obsidian settings
 ### Core Plugins
+- Some recommended obsidian core plugins
 ## Plugins
+### Almost a Requirement
+- Dataview
+### Bestiary
+- 13th Age Statblocks
+- TTRPG Statblocks
+-- Note, link to other layouts too
 ### Inventory Management
+- DB Folder
+- Inline Scripts
 ### Note Management
-### Statblocks
+- Admonitions
+- Templater
+### Maps
+- Leaflet
 ## Themes
 ### Great Dark and Light Themes
+- AnuPpuccin
+- EbullientWorks
+- ITS Theme
+- Minimal Theme
 ### Great Dark Themes
+- Dracula (Official)
 ### Great Light Themes
+- Dragonglass (Default Theme)
 ## Snippets
 ### Callouts
-### Option
+- Anubis' Caption Callout
+- ITS Callouts
+### Checkboxes
 ### Option
 ### Option
 ## External Tools
 ### CLI
+- Json-Cli by Ebullient
 ### Text Editors
+- Sublime Text
 ## Obsidian Vaults
 ### D20 Style
 - D&D SRD
 ###
 - Ironsworn
-## Guides & Social Media
-### Josh Plunket
+## Guides
+### Patreon
+- Josh's Playlist
 ### Leah
 ### Nicole
 ## Misc
+###
 
 
 
