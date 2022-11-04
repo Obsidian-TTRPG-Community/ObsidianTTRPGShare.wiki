@@ -7,7 +7,7 @@ For contributors, take note of the different format on this page. The rules on t
 - Dates in _YYYY-MM-DD_ format
 
 ## Video Guides
-### Introductions to Obsidian
+### Introduction to Obsidian
 - _2021-12-01_ - [**Obsidian TTRPG Campaign Management - An Introduction**](https://www.youtube.com/watch?v=wCuoaRWUqlQ) by [**Josh Plunkett**](https://www.patreon.com/JPlunkett/)
 - _2022-10-21_ - [**Obsidian for Non-Coders _and no plugins_**](https://www.youtube.com/watch?v=5qRVquqRH0k) by [**Nicole van der Hoeven**](https://nicolevanderhoeven.com/)
 
