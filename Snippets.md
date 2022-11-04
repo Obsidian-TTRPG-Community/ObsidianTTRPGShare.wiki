@@ -6,7 +6,7 @@ But Snippets can also be a source of headache and trouble if they are written im
 - Please link to the individual snippet and/or snippet guide. 
 - If both are available, link to the guide first, and then include the snippet as a dependency. 
 
-## Everything But the Cursed Text
+## All But the Cursed Texts
 - A theme that is not a theme?
 
 ## Callouts
