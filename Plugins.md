@@ -5,7 +5,7 @@ If a plugin can go into multiple categories, you are allowed to list it, but we 
 Any more, and you may want to consider listing it under the **Cursed Gem** category. 
 
 ## All But the Cursed Gems
-**Name**: [**Dataview**](https://github.com/blacksmithgu/obsidian-dataview) by [**Michael Brenan**](https://github.com/blacksmithgu]
+**Name**: [**Dataview**](https://github.com/blacksmithgu/obsidian-dataview) by [**Michael Brenan**](https://github.com/blacksmithgu)
 
 **Summary**: Dataview dataview dataview.. what don't you do? Pay the bills, is about it. Dataview is a plugin that turns your vault into a database. It is so popular, and used so much, it ought to be a core plugin at this point. 
 
