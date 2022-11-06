@@ -1,0 +1,11 @@
+Some of the community's most valuable will not become an Obsidian plugin or be made into a Markdown format, because it's web-based counterpart is too good. Many generators fit into this bucket where it is technically possible to do what they do, but at the cost of a lot of manual work, scripts, and plugins. Sometimes, it's best to use an iframe instead, or have a backup when your table rollers just do not feel random enough.
+
+And there are cases where you need to get a map for Obsidian Leaflet and you do not know where to look. This page is for all those external websites that help make our time within Obsidian a little bit easier.
+
+## Cartography
+
+**Name**: [Anna B. Meyer Fantasy Cartography](https://www.annabmeyer.com)
+
+**Summary**: Free maps, heraldry icons, and more. A wonderful and reliable resource to add to your already large collection of cartography graphics.
+
+**Submitted By**: @Sigrunixia/@LittleMaelstrom
