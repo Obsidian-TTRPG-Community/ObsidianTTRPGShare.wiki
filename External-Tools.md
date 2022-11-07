@@ -1,5 +1,12 @@
 ## Command Line Interface
-- Json-Cli by Ebullient
+
+**Name**: [**Json5e-Convert-Cli**](https://github.com/ebullient/json5e-convert-cli) by [**ebullient**](https://github.com/ebullient)
+
+**Summary**: The Json5e CLI tool take the information that is available in your owned physical books, and makes it available in lovely Obsidian Markdown, using the power of 5e.tools' database. Raw data is filtered through pre-determined templates that make initial setup a breeze and further updates even easier. Furthermore, the author of the tool is always looking for further ways to push the edge of what can be done as far as modification of those templates and is open to requests. If you have content you need to get into digital format from your books, give it a try, and you will not be disappointed. 
+
+**Mandatory Disclaimer**: _Please limit any information you utilize from 5e.tools to content that you own_. 
+
+**Submitted By**: @Sigrunixia/@LittleMaelstrom
 
 ## Exporters
 
