@@ -1,5 +1,4 @@
 ## Great Dark and Light Themes
-- AnuPpuccin
 - EbullientWorks
 
 ***
