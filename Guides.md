@@ -7,7 +7,7 @@ The rules on the [[Home|Home]] page for template and sorting do not apply.
 Instead, we'll want to lay out the content:
 - _**Beginner** to **advanced**_
 - _**Oldest** to **newest**_ 
-- Dates in _YYYY-MM-DD_ format
+- Dates in _**YYYY-MM-DD**_ format
 
 ## Video Guides
 ### Introduction to Obsidian
