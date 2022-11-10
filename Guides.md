@@ -1,4 +1,5 @@
 Here you can find guides on how to put many of these different wonderful categories together into something that makes your Obsidian fun to work with. 
+
 Scroll on down to find a category of your choice, pick a guide, and give it a whirl.
 
 ## Contribution Guidelines
@@ -16,5 +17,3 @@ Instead, we'll want to lay out the content:
 
 ### Overview: Obsidian For TTRPG
 - _2021-11-10_ - **[Obsidian for TTRPG -Introduction 2022](https://www.youtube.com/watch?v=wCuoaRWUqlQ)** by **[Josh Plunkett](https://www.patreon.com/JPlunkett/)**
-
-
