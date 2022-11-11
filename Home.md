@@ -48,7 +48,7 @@ Content should roughly follow this format in the example below, and separated by
 
 **Dependencies**: Wordnik requires an API code to work. It is free if you wait for one to generate (took mine a few days), or you can donate $5 USD and receive one instantly. Wordnik is a registered 501 3(c) for U.S., players and nationals, so the donation is tax deductible if you itemize. 
 
-**Submitted By**: @Sigrunixia/@LittleMaelstrom
+**Submitted By**: @Sigrunixia
 
 ***
 
