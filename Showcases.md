@@ -11,4 +11,4 @@ A Megavault can be thought as an all-in-one vault; it contains everything for mu
 
 Whether it's the naming schema, a template, or admonitions idea, or even the file structure itself, there is something you are bound to take away from this site. 
 
-**Submitted By**: _@Sigrunixia_
+**Submitted By**: @Sigrunixia
