@@ -1,6 +1,6 @@
 These are Obsidian-Ready vaults that have been made publicly available to download and use. 
 
-Some of them are limited to SRD or OGL formats, however, they provide a great starting point to add your paid content to, or to give you an idea about what Obsidian can do. 
+Some of them are limited to SRD or OGL formats. However, they provide a great starting point to add your paid content to, or to give you an idea about what Obsidian can do. 
 
 ## Dungeons and Dragons
 **Name**: **[Dungeons and Dragons 5E SRD](https://github.com/OldManUmby/DND.SRD.Wiki)**
