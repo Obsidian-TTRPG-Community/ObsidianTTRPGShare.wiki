@@ -15,14 +15,15 @@ But Snippets can also be a source of headache and trouble if they are written im
 
 ***
 
-**Name**: [**ITS Callouts**](https://github.com/SlRvb/Obsidian--ITS-Theme/blob/main/Guide/Callouts.md) by [**SlRvb**](https://github.com/SlRvb)
+**Name**: **[ITS Callouts](https://github.com/SlRvb/Obsidian--ITS-Theme/blob/main/Guide/Callouts.md)** by **[SlRvb](https://github.com/SlRvb)**
 
 **Summary**: ITS Callouts greatly expands the callout types that are available to you within Obsidian. Wikipedia-style Infoboxes, Tarot-Card Setups, Kansan Boards, Media Grids, an Event Timeline.. So much to list, so little time. Just get it, you won't be disappointed. 
 
-**Alert**: Do you already use [**ITS Theme**](https://github.com/SlRvb/Obsidian--ITS-Theme)? Skip this snippet below! It's already built into ITS! Head back to the ITS Callout Guide or move onto another snippet. 
+**Alert**: Do you already use **[ITS Theme](https://github.com/SlRvb/Obsidian--ITS-Theme)**? Skip this snippet below! It's already built into ITS! Head back to the ITS Callout Guide or move onto another snippet. 
 
-**Dependencies**: [**ITS Callout Snippet**](https://github.com/SlRvb/Obsidian--ITS-Theme/blob/main/Snippets/S%20-%20Callouts.css)
+**Dependencies**: **[ITS Callout Snippet](https://github.com/SlRvb/Obsidian--ITS-Theme/blob/main/Snippets/S%20-%20Callouts.css)**
 
+**Submitted By**: @Sigrunixia
 
 ## Checkboxes
 
