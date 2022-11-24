@@ -1,6 +1,15 @@
 This is a page that Showcases how users have put together their campaign and plugin setups within Obsidian, but does not contain a guide on how to use them, and may or may not contain a plugin/appearance list with them. 
 
-The Showcases are meant to generate inspiration, creativity, and lets me honest, some competitiveness. 
+The Showcases are meant to generate inspiration, creativity, and let us be honest, some competitiveness. 
+
+## Submission Attributions
+
+Due to the popularity on Showcases, and the questions that tend to follow on how to achieve such looks, submissions can be appear in one of the following formats:
+1. Normally, where the user's Github, Discord username, or some other public form of attribution is given.
+2. Submitters can choose to use a pseudonym of their choice and have @Sigrunixia or @ObsidianTTRPGProject (Little Maelstrom or JoshPlunkett on Discord) submit it with that pseudonym.
+3. If Submitters do not have/want a pseudonym, @Sigrunixia or @ObsidianTTRPGProject (Little Maelstrom or JoshPlunkett on Discord) will assign that person an AwesomeAnonymous1000D1000 number, **Example**: `AwesomeAnonymous520526`, and submit it for them.
+
+If a user wishes to submit detailed information on how to achieve a look, that may be better suited for the [[Guides|Guides]] section.
 
 ## Megavaults
 A Megavault can be thought as an all-in-one vault; it contains everything for multiple aspects of your note storage needs. 
