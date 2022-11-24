@@ -1,11 +1,26 @@
-These are Obsidian-Ready vaults that have been made publicly available to download and use. Most of them are limited to SRD or OGL formats, however, they provide a great starting point to add your paid content to, or to give you an idea about what Obsidian can do. 
+These are Obsidian-Ready vaults that have been made publicly available to download and use. 
 
-## D20
-**Name**: [**Dungeons and Dragons 5E SRD**](https://github.com/OldManUmby/DND.SRD.Wiki)
+Some of them are limited to SRD or OGL formats, however, they provide a great starting point to add your paid content to, or to give you an idea about what Obsidian can do. 
 
-**Summary**: The D&D5E SRD content in Markdown Format. It matches the PDF and online SRD closely and the maintainer is constantly improving upon it to make it more useful to players and game masters alike. They accept feature requests, and are as of writing, looking for assistance in making a second copy of the SRD with plugin compatibility built-in.  
+## Dungeons and Dragons
+**Name**: **[Dungeons and Dragons 5E SRD](https://github.com/OldManUmby/DND.SRD.Wiki)**
 
-**Submitted By**: @Sigrunixia/@LittleMaelstrom
+**Summary**: The D&D 5E SRD content in Markdown Format. It matches the PDF and online SRD closely and the maintainer is constantly improving upon it to make it more useful to players and game masters alike. They accept feature requests, and are as of writing, looking for assistance in making a second copy of the SRD with plugin compatibility built-in.  
 
-## D10-D6
-- Ironsworn Vault - Check if Alive...
+**Submitted By**: @Sigrunixia
+
+## Ironsworn
+
+**Name**: **[Ironsworn Obsidian Template](https://github.com/danreuben/ironsworn-obsidian-template)** by **[Dan Reuben](https://github.com/danreuben)**
+
+**Summary**: A vault to help you play Ironsworn. This is what I would label as an intermediate vault due to its basic use of **[Inline Scripts](https://github.com/jon-heard/obsidian-inline-scripts)** and **[Obsidian Leaflet](https://github.com/valentine195/obsidian-leaflet-plugin)**. It is functional, but looks like it is still under construction as of posting (2022-11-23) so please give the author some constructive feedback.
+
+**Submitted By**: @Sigrunixia
+
+### Ironsworn: Starforged
+
+**Name**: **[Forged in Obsidian](https://github.com/ericbright2002/Forged_in_Obsidian)** by **[Ericbright2002](https://github.com/ericbright2002)**
+
+**Summary**: This is certainly not your average Obsidian vault. I would not use this if you are an absolute beginner, because woah, is it packed with some advanced features thanks to its heavy, heavy integration of **[Inline Scripts](https://github.com/jon-heard/obsidian-inline-scripts)**. I took it for a spin and you will not be disappointed, though beware, you may want to have a copy of the Ironsworn: Starforged to reference because this is not a rulebook. 
+
+**Submitted By**: @Sigrunixia
