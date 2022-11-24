@@ -15,6 +15,8 @@ Some of them are limited to SRD or OGL formats, however, they provide a great st
 
 **Summary**: A vault to help you play Ironsworn. This is what I would label as an intermediate vault due to its basic use of **[Inline Scripts](https://github.com/jon-heard/obsidian-inline-scripts)** and **[Obsidian Leaflet](https://github.com/valentine195/obsidian-leaflet-plugin)**. It is functional, but looks like it is still under construction as of posting (2022-11-23) so please give the author some constructive feedback.
 
+**Supplementals**: **[Ironsworn Rulebook](https://www.drivethrurpg.com/product/238369/Ironsworn?manufacturers_id=12876)**
+
 **Submitted By**: @Sigrunixia
 
 ### Ironsworn: Starforged
@@ -22,5 +24,7 @@ Some of them are limited to SRD or OGL formats, however, they provide a great st
 **Name**: **[Forged in Obsidian](https://github.com/ericbright2002/Forged_in_Obsidian)** by **[Ericbright2002](https://github.com/ericbright2002)**
 
 **Summary**: This is certainly not your average Obsidian vault. I would not use this if you are an absolute beginner, because woah, is it packed with some advanced features thanks to its heavy, heavy integration of **[Inline Scripts](https://github.com/jon-heard/obsidian-inline-scripts)**. I took it for a spin and you will not be disappointed, though beware, you may want to have a copy of the Ironsworn: Starforged to reference because this is not a rulebook. 
+
+**Supplementals**: **[Ironsworn: Starforged Rulebook](https://www.drivethrurpg.com/product/391653/Ironsworn-Starforged?manufacturers_id=12876)**
 
 **Submitted By**: @Sigrunixia
