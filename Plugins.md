@@ -14,9 +14,15 @@ Any more, and you may want to consider listing it under the **Cursed Gem** categ
 **Submitted By**: @Sigrunixia
 
 ## Bestiary
-- 13th Age Statblocks
-- TTRPG Statblocks
--- Note, link to other layouts too
+**Name**: **[TTRPG Statblocks](https://github.com/valentine195/obsidian-5e-statblocks)** by **[Valentine195](https://github.com/valentine195)**
+
+**Summary**: Create statblocks inside of Obsidian to display your monsters, npc's, characters, and more. Includes functionality for rollable dice. Use its internal bestiary for storage, or read directly from your Obsidian note, or both! This is considered a **must have** for any TTRPG user.
+
+**Application**: The customization of the layouts allows these statblocks to be modified to work with any system, not just Dungeons and Dragons. It can also be modified to work with unusual entities, like vehicles or even characters, as long as the layout is set up correctly.  
+
+**Submitted By**: @Sigrunixia
+
+###
 
 ## Inventory Management
 - DB Folder
