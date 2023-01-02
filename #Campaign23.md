@@ -8,6 +8,8 @@ _**How it started**_
 
 "#Campaign23 sounds far more up my alley than dungeon23, since I GM Genesys, for which 'dungeons' aren't really a thing." - Craftidore
 
+"I'm on a fence. Maybe not dungeon23, but #rpg23 with an "rpg note per day." - Nikodemus
+
 **_Rules_**
 
 Do something related to management of your campaign(s) everyday.
