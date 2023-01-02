@@ -17,7 +17,8 @@ Keep it simple.
 ## Intro to #Dungeon23
 - Dungeon23 intro by **[Red Dice Diaries](https://reddicediaries.bearblog.dev/dungeon23-intro/)**
 - Alternative Dungeon23 Schedule by **[Emmy Verte](https://spooky.blot.im/dungeon23)**
-- The #Space23 Variant by **[Rthorm](https://rthorm.wordpress.com/author/rthorm/)**
+- Weekly #dungeon23 prompts at **[Dungeon23 Carrd](https://dungeon23.carrd.co)**
+- **The #Space23 Variant** by **[Rthorm](https://rthorm.wordpress.com/author/rthorm/)**
 
 
 ## Resources
