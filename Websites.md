@@ -8,4 +8,12 @@ And there are cases where you need to get a map for Obsidian Leaflet and you do 
 
 **Summary**: Free maps, heraldry icons, and more. A wonderful and reliable resource to add to your already large collection of cartography graphics.
 
-**Submitted By**: @Sigrunixia/@LittleMaelstrom
+**Submitted By**: @Sigrunixia
+
+## Github Repositories
+
+**Name**: **[Magictools](https://github.com/ellisonleao/magictools)**
+
+**Summary**: A large repository list of curated game development resources, which includes free and paid content. 
+
+**Submitted By**: @Sigrunixia
