@@ -6,9 +6,9 @@ _**How it started**_
 
 "_There is no official #Campaign23, just me yoinking the dungeon23 idea and doing something else 😜. As far as my plans are, I'm just trying to get my butt moving. So low stress work on different parts of the campaign with the day schedule in my picture to help point focus on something and not burn myself out only doing encounters/research/NPCs/etc for an entire month 🥴._" - SlRvb
 
-"#Campaign23 sounds far more up my alley than dungeon23, since I GM Genesys, for which 'dungeons' aren't really a thing." - Craftidore
+"_#Campaign23 sounds far more up my alley than dungeon23, since I GM Genesys, for which 'dungeons' aren't really a thing._" - Craftidore
 
-"I'm on a fence. Maybe not dungeon23, but #rpg23 with an "rpg note per day." - Nikodemus
+"_I'm on a fence. Maybe not dungeon23, but #rpg23 with an "rpg note per day._" - Nikodemus
 
 **_Rules_**
 
