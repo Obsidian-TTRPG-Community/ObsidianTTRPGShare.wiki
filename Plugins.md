@@ -13,6 +13,15 @@ Any more, and you may want to consider listing it under the **Cursed Gem** categ
 
 **Submitted By**: @Sigrunixia
 
+
+**Name:** **[Templater](https://github.com/SilentVoid13/Templater)** by **[SilentVoid13](https://github.com/SilentVoid13)**
+
+**Summary**: If Dataview is a powerhouse database, then Templater is the original note automator king. Many Character, Location, Scene, Session, Faction, and even Handlebar templates rely on the PHP variable functions that templater adds to 
+
+**Application**: Nearly anything. Template files that can wait to move until saved, ask for a title and rename themselves, or add metadata based off where they are moved to or how they are tagged. These make templating and thus adding of mass amounts of data to your vault so much easier.
+
+**Submitted By**: @Sigrunixia
+
 ## Bestiary
 **Name**: **[TTRPG Statblocks](https://github.com/valentine195/obsidian-5e-statblocks)** by **[Valentine195](https://github.com/valentine195)**
 
