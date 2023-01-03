@@ -27,3 +27,13 @@ And there are cases where you need to get a map for Obsidian Leaflet and you do 
 **Summary**: A large repository list of curated game development resources, which includes free and paid content. 
 
 **Submitted By**: @Sigrunixia
+
+## Graphing
+
+### Mermaid
+
+**Name**: **[Grouping Mermaid Nodes in Subgraphs](https://waylonwalker.com/mermaid-subgraphs/)** by **[Waylon Walker](https://twitter.com/_WaylonWalker)**
+
+**Summary**: A helpful tutorial on wrestling with one of the compexities with mermaid; subgraphing. 
+
+**Submitted By**: @Sigrunixia
