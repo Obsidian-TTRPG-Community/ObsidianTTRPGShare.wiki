@@ -15,7 +15,9 @@ Please use the following template when adding your addition. If possible please 
 ```
 **Name:** **[Name of Game](www.name-of-game.com)**
 
-**System Type:** D20, Storybuilding, reading tea leaves, etc.
+**License:** If Known, else Delete
+
+**System Type:** D20, Storybuilding, reading tea leaves, etc. If Known, else Delete.
 
 **Summary:** What is the Game about? How would you sell it to a friend?
 
