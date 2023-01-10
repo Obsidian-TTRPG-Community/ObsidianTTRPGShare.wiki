@@ -8,7 +8,9 @@ In late December of 2022 and early January of 2023, a leak was passed around det
 
 ## The Template
 
-Whether or not this is true, this has soured some of the gaming community. This list is devoted to highlighting TTRPG's that have no affiliation with the OGL at all. Please use the following template when adding your addition. If possible please try to keep it in alphabetical order but if not, I'll clean it up. :)
+Whether or not this is true, this has soured some of the gaming community. It has also encouraged others to explore testing the waters of other TTRPG systems. As such, this list is devoted to highlighting TTRPG's that have no affiliation with the OGL at all. 
+
+Please use the following template when adding your addition. If possible please try to keep it in alphabetical order but if not, I'll clean it up. :)
 
 ```
 **Name:** **[Name of Game](www.name-of-game.com)**
