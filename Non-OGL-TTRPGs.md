@@ -26,11 +26,19 @@ Please use the following template when adding your addition. If possible please 
 
 ## The Games
 
+### B
 
-### A
+**Name:** **[Bunkers and Badasses](https://nerdvanagames.com)**
 
+**License:** _Unknown_. Nerdvana and Gearbox are figuring out how they want to handle community content, but they are most certainly not OGL.
 
+**System Type:** D20
 
+**Summary:** You think with the name Bunkers and Badasses, this would be OGL, but nope. Satire. This is about as close to Dungeons and Dragons as I am to Santa Claus, in that we both like cookies. Guns, explosions, loot, lots of enemies, and Badass Move shenanigans. This game does not take itself seriously and demands the BM (Bunker Master) maximize the fun of the game no matter what. So if the roll ends up a one but somehow the gun slipping out of one's hands misfires and sets off a chain of events that creates the end of the civilization as we know it, and that makes your players happy? Make it happen!
+
+Also, check out the [Discord Community here](https://discord.gg/3VgYn9sq) where the devs of the game hang out. We're cooking up some awesome Homebrew with, and without them. Just in case, y'know?
+
+**Submitted By:** @Sigrunixia
 
 ### H
 
