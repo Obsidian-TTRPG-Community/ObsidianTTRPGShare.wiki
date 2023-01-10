@@ -51,3 +51,13 @@ Also, check out the [Discord Community here](https://discord.gg/3VgYn9sq) where 
 **Summary:** You and your friends are a group of travelers, explorers, mercenaries or treasure hunters. You travel through the perilous wilderness from settlement to settlement. Doing what? Taking on missions, jobs, and adventures that others refuse to do. Man, sucks to be you.
 
 **Submitted By:** @Sigrunixia
+
+### O
+
+**Name:** **[The One Ring](https://freeleaguepublishing.com/en/games/the-one-ring/)**
+
+**System Type:** Dice Pool (1d12-1+Xd6)
+
+**Summary:** You and your friends are adventurers in Middle-earth in the Third Age.
+
+**Submitted By:** jhilker98 (ThatGuy#2029 on the discord)
