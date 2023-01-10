@@ -25,3 +25,21 @@ Please use the following template when adding your addition. If possible please 
 ```
 
 ## The Games
+
+
+### A
+
+
+
+
+### H
+
+**Name:** **[Heroes of Adventure](https://nameless-designer.itch.io/heroes-of-adventure)**
+
+**License:** [(CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/?ref=chooser-v1)
+
+**System Type:** D20
+
+**Summary:** You and your friends are a group of travelers, explorers, mercenaries or treasure hunters. You travel through the perilous wilderness from settlement to settlement. Doing what? Taking on missions, jobs, and adventures that others refuse to do. Man, sucks to be you.
+
+**Submitted By:** @Sigrunixia
