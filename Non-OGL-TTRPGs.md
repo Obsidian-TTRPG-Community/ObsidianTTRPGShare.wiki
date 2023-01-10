@@ -40,6 +40,22 @@ Also, check out the [Discord Community here](https://discord.gg/3VgYn9sq) where 
 
 **Submitted By:** @Sigrunixia
 
+### G
+
+**Name:** **[Gumshoe](https://pelgranepress.com/product-category/gumshoe/)**
+
+**License:** [(CC BY 3.0)](https://creativecommons.org/licenses/by/3.0/)
+
+**System Type:** d6, Storytelling
+
+**Summary:** You will always find the clue. Imagine playing a game where the fun comes from trying to piece together a mystery and discovering why these things tie together. There's no excessive rolling of dice hoping you get the correct number to progress, or getting stuck without the lead. You're always moving forward, and it's all about the journey and a few spent points here and there. 
+
+The road you take in Gumshoe is one that will lead to good outcomes, but not necessarily for you. 
+
+_Check out Cthulu Confidential and Night's Black Agents campaign modules for a more gritty experience._ 
+
+**Submitted By:** @Sigrunixia
+
 ### H
 
 **Name:** **[Heroes of Adventure](https://nameless-designer.itch.io/heroes-of-adventure)**
@@ -51,6 +67,7 @@ Also, check out the [Discord Community here](https://discord.gg/3VgYn9sq) where 
 **Summary:** You and your friends are a group of travelers, explorers, mercenaries or treasure hunters. You travel through the perilous wilderness from settlement to settlement. Doing what? Taking on missions, jobs, and adventures that others refuse to do. Man, sucks to be you.
 
 **Submitted By:** @Sigrunixia
+
 
 ### O
 
