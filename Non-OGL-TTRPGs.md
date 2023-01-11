@@ -88,3 +88,13 @@ _Check out Cthulu Confidential and Night's Black Agents campaign modules for a m
 **Summary:** Distopian near-future with a mix of fantasy & cyberpunk elements. Hiest/Detective style gameplay. The lore of the world is deep, all the rules take a while to learn, but mixing magic and tech with detective/hiest stories leads to lots of unexpected creative play.
 
 **Submitted By:** B10N1C
+
+### W
+
+**Name:** **[World of Darkness](https://www.worldofdarkness.com/)**
+
+**System Type:** D10 Dice Pool, Storytelling-Heavy
+
+**Summary:** Play a classical monster (vampire, werewolf, etc.), a mage, or a monter hunter in a dark and horrific modern world. Usually campaigns limit the PCs to a particular monster type, but you can mix them as the base rules are universal.
+
+**Submitted By:** B10N1C
