@@ -68,6 +68,17 @@ _Check out Cthulu Confidential and Night's Black Agents campaign modules for a m
 
 **Submitted By:** @Sigrunixia
 
+### M
+
+**Name:** **[Monster of the Week](https://evilhat.com/product/monster-of-the-week/)**
+
+**License:** [Apocolype World](https://en.wikipedia.org/wiki/Powered_by_the_Apocalypse)
+
+**System Type:** D6 super-simple mechanics
+
+**Summary:** This is one of many games based on the Apocolypse World mechanics, and so far my favorite. The rules are super easy to learn, and the gameplay is focused on storytelling. Episodes are played like a TV series, think X-files of Supernatural.
+
+**Submitted By:** B10N1C
 
 ### O
 
