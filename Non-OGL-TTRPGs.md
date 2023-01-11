@@ -78,3 +78,13 @@ _Check out Cthulu Confidential and Night's Black Agents campaign modules for a m
 **Summary:** You and your friends are adventurers in Middle-earth in the Third Age.
 
 **Submitted By:** jhilker98 (ThatGuy#2029 on the discord)
+
+### S
+
+**Name:** **[Shadowrun 6e](https://www.shadowrunsixthworld.com/)**
+
+**System Type:** D6 Dice Pool
+
+**Summary:** Distopian near-future with a mix of fantasy & cyberpunk elements. Hiest/Detective style gameplay. The lore of the world is deep, all the rules take a while to learn, but mixing magic and tech with detective/hiest stories leads to lots of unexpected creative play.
+
+**Submitted By:** B10N1C
