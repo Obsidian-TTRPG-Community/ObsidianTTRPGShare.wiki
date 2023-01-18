@@ -20,7 +20,7 @@ Success is measured in doing something that makes you feel good about what you d
 
 ## Inspiration Workflows (Incomplete)
 
-Pick 1 from two different columns. 
+Pick One from Two different columns. Want to do Hard Mode? Roll!
 
 | **Referencing**     | **Worldbuilding**   | **Refining**        | **Glam**                     | **Maintenance**       | **Pruning**         |
 |:------------------- |:------------------- |:------------------- |:---------------------------- |:--------------------- |:------------------- |
