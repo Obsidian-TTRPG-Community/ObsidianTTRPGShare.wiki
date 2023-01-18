@@ -27,7 +27,7 @@ Pick One from Two different columns. Want to do Hard Mode? Roll!
 | Reading Books       | Protagonists        | Meditation          | Edit CSS                     | Clean Metadata        | Ask #Creative       |
 | Audiobooks          | Antagonists         | Showerthoughts      | Draw Images of Worldbuilding | Clean Vault           | Ask #Tabletop-Games |
 | Wikipedia           | False Protagonists  | Ask #Tabletop-Games | Paint Worldbuilding          | Uniform Naming System |   Merge extremely-related notes                  |
-| Tabletop Books      | City                | Ask #Creative       | Add Image to a file          | Backup Vault                      |                     |
+| Tabletop Books      | City                | Ask #Creative       | Add Image to a file          | Backup Vault                      | Reduce a clutter point                    |
 | Media Watching      | Region              | ChatGPT                     | Add Music to a file          | Update MOCs                      |                     |
 | People Watching     | Planet              | Playtesting                    | Create a relationship Graph  | Update Plugins                      |                     |
 | Game Watching       | Faction             |                     |                              | Update Themes                      |                     |
