@@ -18,7 +18,9 @@ Keep it low stress.
 
 Success is measured in doing something that makes you feel good about what you did that day, and not the quantity of what you did that day.
 
-## Inspiration Workflows (Incomplete)
+## Inspiration Workflows
+
+_This is forever a work in progress. Feel free to add your own to the table._
 
 Pick One from Two different columns. Want to do Hard Mode? Roll!
 
