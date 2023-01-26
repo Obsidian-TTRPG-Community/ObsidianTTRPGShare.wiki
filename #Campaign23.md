@@ -22,7 +22,7 @@ Success is measured in doing something that makes you feel good about what you d
 
 _This is forever a work in progress. Feel free to add your own to the table._
 
-Pick One from Two different columns. Want to do Hard Mode? Roll!
+Pick **One** from **Two** different columns. Want to do Hard Mode? **Pin the cursor on the table.**
 
 | **Referencing**     | **Worldbuilding**   | **Refining**        | **Glam**                     | **Maintenance**       | **Pruning**         |
 |:------------------- |:------------------- |:------------------- |:---------------------------- |:--------------------- |:------------------- |
