@@ -38,11 +38,22 @@ Any more, and you may want to consider listing it under the **Cursed Gem** categ
 - Inline Scripts
 
 ## Note Management
-- Admonitions
+
+**Name**: **[Admonitions](https://github.com/valentine195/obsidian-admonition)** by **[Valentine195](https://github.com/valentine195)**
+
+**Summary**: For when callouts do not get the job done, admonitions are for you. Take the power of a code-block, with the prettiness of a callout, and combine it into one. That is admonitions. 
+
+**Application**: So I heard you like.... Tables in your admonitions, Dataviews and attributions, statblocks that stick side by side, and tables that don't wander and hide. They accept your callouts too, it's true, and as of late they are sharable files boo! 
+
+Really, just get them, don't make me sing a song to you over discord. 
+
+**Submitted By**: @Sigrunixia
+
 - Templater
 
 ## Maps
 - Leaflet
 
 ## Writing
+
 
