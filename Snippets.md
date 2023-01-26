@@ -9,10 +9,6 @@ But Snippets can also be a source of headache and trouble if they are written im
 ## All But the Cursed Texts
 - A theme that is not a theme?
 
-## Callouts
-- Anubis' Caption Callout (@Sigrunixia Note to Self- Ask them nicely first)
-
-
 ***
 
 **Name**: **[ITS Callouts](https://github.com/SlRvb/Obsidian--ITS-Theme/blob/main/Guide/Callouts.md)** by **[SlRvb](https://github.com/SlRvb)**
