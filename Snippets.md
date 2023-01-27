@@ -6,6 +6,8 @@ But Snippets can also be a source of headache and trouble if they are written im
 - Please link to the individual snippet and/or snippet guide. 
 - If both are available, link to the guide first, and then include the snippet as a dependency. 
 
+For Admonitions, please place the code within a code block unless you are sharing them in mass snippet form. 
+
 ## All But the Cursed Texts
 - A theme that is not a theme?
 
@@ -20,6 +22,9 @@ But Snippets can also be a source of headache and trouble if they are written im
 **Dependencies**: **[ITS Callout Snippet](https://github.com/SlRvb/Obsidian--ITS-Theme/blob/main/Snippets/S%20-%20Callouts.css)**
 
 **Submitted By**: @Sigrunixia
+
+## Admonitions Callouts
+
 
 ## Checkboxes
 
