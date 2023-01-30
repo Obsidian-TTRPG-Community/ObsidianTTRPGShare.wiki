@@ -1,10 +1,7 @@
 # Non-OGL TTRPGs: The Scoop
-In late December of 2022 and early January of 2023, a leak was passed around detailing the release of OGL1.1 as promised by Wizards of the Coasts. Included in this leak as of writing on 2023-01-10 is wording that prior OGL1.0a content may be invalid going forward. You can read more about the [situation here at Gizmodo](https://gizmodo.com/dnd-wizards-of-the-coast-ogl-1-1-open-gaming-license-1849950634). 
+In late December of 2022 and early January of 2023, a leak was passed around detailing the release of OGL1.1 as promised by Wizards of the Coasts. Included in this leak as of writing on 2023-01-10 is wording that prior OGL1.0a content may be invalid going forward. You can read more about the [situation here at Gizmodo](https://gizmodo.com/dnd-wizards-of-the-coast-ogl-1-1-open-gaming-license-1849950634). The fallout since then has been immense, and the Wikipedia Article on **[Wizards of the Coast](https://en.wikipedia.org/wiki/Wizards_of_the_Coast#2020–present)** covers the outcome very well.
 
-
-- 
--
-- 
+Needless to say, the Obsidian TTRPG Community has moved onto alternatives. 
 
 ## The Template
 
