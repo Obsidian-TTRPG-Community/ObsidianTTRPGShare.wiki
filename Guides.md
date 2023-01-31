@@ -13,8 +13,8 @@ Instead, we'll want to lay out the content:
 ## Video Guides
 ### Introduction to Obsidian
 - _2021-12-01_ - **[Obsidian TTRPG Campaign Management - An Introduction](https://www.youtube.com/watch?v=wCuoaRWUqlQ)** by **[Josh Plunkett](https://www.patreon.com/JPlunkett/)**
+- _2022-08-25_ - **Beginners Guide to Obsidian - Amazing App for Notes**](https://youtu.be/gqRgLCIfn2g)** by **[Bag of Tips](https://www.youtube.com/@BagOfTips)**
 - _2022-10-21_ - [**Obsidian for Non-Coders _and no plugins_**](https://www.youtube.com/watch?v=5qRVquqRH0k) by [**Nicole van der Hoeven**](https://nicolevanderhoeven.com/)
-
 
 ### Overview: Obsidian For TTRPG
 - _2021-11-10_ - **[Obsidian for TTRPG -Introduction 2022](https://www.youtube.com/watch?v=wCuoaRWUqlQ)** by **[Josh Plunkett](https://www.patreon.com/JPlunkett/)**
