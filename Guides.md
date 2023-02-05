@@ -19,3 +19,7 @@ Instead, we'll want to lay out the content:
 ### Overview: Obsidian For TTRPG
 - _2021-11-10_ - **[Obsidian for TTRPG -Introduction 2022](https://www.youtube.com/watch?v=wCuoaRWUqlQ)** by **[Josh Plunkett](https://www.patreon.com/JPlunkett/)**
 - _2023-01-01_ - **[Overview of my TTRPG Vault](https://www.youtube.com/watch?v=QddTk4guRyk)** by **[Josh Plunkett](https://www.patreon.com/JPlunkett/)**
+
+### Guides & Templates: Obsidian For TTRPG
+- _2023-02-02_ - **[Obsidian For TTRPG - NPC Template & Database!](https://youtu.be/5LWSIIcmNGg)** by **[Bag of Tips](https://www.youtube.com/@BagOfTips)**
+- _2023-02-05_ - **[Obsidian For TTRPG - Settlement Template & Database!](https://youtu.be/hF-pL5EtixU** by **[Bag of Tips](https://www.youtube.com/@BagOfTips)**
