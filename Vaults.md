@@ -2,6 +2,13 @@ These are Obsidian-Ready vaults that have been made publicly available to downlo
 
 Some of them are limited to SRD or OGL formats. However, they provide a great starting point to add your paid content to, or to give you an idea about what Obsidian can do. 
 
+## TTRPG
+**Name**: **[Community TTRPG Obsidian Vault](https://github.com/BagOfTips/Community-TTRPG-Obsidian-Vault)**
+
+**Summary**: This vault is set up to give users a set of templates and databases they can drag and drop into their own vaults, quickly helping up any start-up GM or Pros looking for new methods. These templates have had a lot of time and thought put into them and are available to use for the community.
+
+**Submitted By**: @ProStashoio
+
 ## Dungeons and Dragons
 **Name**: **[Dungeons and Dragons 5E SRD](https://github.com/OldManUmby/DND.SRD.Wiki)**
 
