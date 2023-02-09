@@ -23,4 +23,4 @@ Instead, we'll want to lay out the content:
 ### Guides & Templates For TTRPG
 - _2023-02-02_ - **[Obsidian For TTRPG - NPC Template & Database!](https://youtu.be/5LWSIIcmNGg)** by **[Bag of Tips](https://www.youtube.com/@BagOfTips)**
 - _2023-02-05_ - **[Obsidian For TTRPG - Settlement Template & Database!](https://youtu.be/hF-pL5EtixU)** by **[Bag of Tips](https://www.youtube.com/@BagOfTips)**
-- _2023-02-09_ - **[OObsidian For TTRPG - Party Dashboard](https://youtu.be/lUYJFkLjams)** by **[Bag of Tips](https://www.youtube.com/@BagOfTips)**
+- _2023-02-09_ - **[Obsidian For TTRPG - Party Dashboard](https://youtu.be/lUYJFkLjams)** by **[Bag of Tips](https://www.youtube.com/@BagOfTips)**
