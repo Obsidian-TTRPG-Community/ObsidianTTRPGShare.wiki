@@ -19,7 +19,7 @@ Some of them are limited to SRD or OGL formats. However, they provide a great st
 ## Ironsworn
 
 
-**Name**: **[Ironsworn](https://github.com/jethoof/Ironsworn) by [Jethoof](https://github.com/jethoof).
+**Name**: **[Ironsworn](https://github.com/jethoof/Ironsworn)** by **[Jethoof](https://github.com/jethoof)**.
 
 **Summary**: You may see Ironsworn and think "Oh another Ironsworn vault." Don't. I command thee! Where Ironsworn Template and Forged took the path of automated scripts, _just_ Ironsworn stuck to elegancy. Relying on the least amount of plugins to keep the vault running so it can keep running as updates happen, and maintaining its great look and SRD simplicity, you would not expect this to be a bare-bones vault. Great care and thought has been put into this vault, and now it is being shared with love for all. Keep it simple, and enjoy it. 
 
