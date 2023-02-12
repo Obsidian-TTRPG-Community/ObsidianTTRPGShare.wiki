@@ -3,6 +3,8 @@ These are Obsidian-Ready vaults that have been made publicly available to downlo
 Some of them are limited to SRD or OGL formats. However, they provide a great starting point to add your paid content to, or to give you an idea about what Obsidian can do. 
 
 ## TTRPG
+
+### System Agnostic
 **Name**: **[Community TTRPG Obsidian Vault](https://github.com/BagOfTips/Community-TTRPG-Obsidian-Vault)**
 
 **Summary**: This vault is set up to give users a set of templates and databases they can drag and drop into their own vaults, quickly helping up any start-up GM or Pros looking for new methods. These templates have had a lot of time and thought put into them and are available to use for the community.
@@ -10,6 +12,9 @@ Some of them are limited to SRD or OGL formats. However, they provide a great st
 **Submitted By**: @ProStashio
 
 ## Dungeons and Dragons
+
+### 5E
+
 **Name**: **[Dungeons and Dragons 5E SRD](https://github.com/OldManUmby/DND.SRD.Wiki)**
 
 **Summary**: The D&D 5E SRD content in Markdown Format. It matches the PDF and online SRD closely and the maintainer is constantly improving upon it to make it more useful to players and game masters alike. They accept feature requests, and are as of writing, looking for assistance in making a second copy of the SRD with plugin compatibility built-in.  
@@ -19,7 +24,7 @@ Some of them are limited to SRD or OGL formats. However, they provide a great st
 ## Ironsworn
 
 
-**Name**: **[Ironsworn](https://github.com/jethoof/Ironsworn)** by **[Jethoof](https://github.com/jethoof)**.
+**Name**: **[Ironsworn](https://github.com/jethoof/Ironsworn)** by **[Jethoof](https://github.com/jethoof)**
 
 **Summary**: You may see Ironsworn and think "Oh another Ironsworn vault." Don't. I command thee! Where Ironsworn Template and Forged took the path of automated scripts, _just_ Ironsworn stuck to elegancy. Relying on the least amount of plugins to keep the vault running so it can keep running as updates happen, and maintaining its great look and SRD simplicity, you would not expect this to be a bare-bones vault. Great care and thought has been put into this vault, and now it is being shared with love for all. Keep it simple, and enjoy it. 
 
@@ -35,7 +40,6 @@ Some of them are limited to SRD or OGL formats. However, they provide a great st
 
 **Submitted By**: @Sigrunixia
 
-***
 
 ### Ironsworn: Starforged
 
