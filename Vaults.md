@@ -25,6 +25,8 @@ Some of them are limited to SRD or OGL formats. However, they provide a great st
 
 **Submitted By**: @Sigrunixia 
 
+***
+
 **Name**: **[Ironsworn Obsidian Template](https://github.com/danreuben/ironsworn-obsidian-template)** by **[Dan Reuben](https://github.com/danreuben)**
 
 **Summary**: A vault to help you play Ironsworn. This is what I would label as an intermediate vault due to its basic use of **[Inline Scripts](https://github.com/jon-heard/obsidian-inline-scripts)** and **[Obsidian Leaflet](https://github.com/valentine195/obsidian-leaflet-plugin)**. It is functional, but looks like it is still under construction as of posting (2022-11-23) so please give the author some constructive feedback.
@@ -32,6 +34,8 @@ Some of them are limited to SRD or OGL formats. However, they provide a great st
 **Supplementals**: **[Ironsworn Rulebook](https://www.drivethrurpg.com/product/238369/Ironsworn?manufacturers_id=12876)**
 
 **Submitted By**: @Sigrunixia
+
+***
 
 ### Ironsworn: Starforged
 
