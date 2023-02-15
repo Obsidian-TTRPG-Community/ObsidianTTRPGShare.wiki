@@ -25,6 +25,7 @@ For Admonitions, please place the code within a code block unless you are sharin
 
 ## Admonitions Callouts
 
+See the Admonitions Section of the Repository as the callouts are stored in .json format. 
 
 ## Checkboxes
 
