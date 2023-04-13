@@ -25,6 +25,20 @@ Please use the following template when adding your addition. If possible please 
 
 ### B
 
+**Name:** **[BRP Classic](https://www.chaosium.com/brp-classic/)**
+
+**License:** Fully Copyright by Chaosium Inc.
+
+**System Type:** D20
+
+**Summary:** BRP is a slightly simpler ruleset that has been the foundation for Stormbringer, Call of Cthulhu, Superworld,  ElfQuest, Ringworld and quite a few more games. The stats are similar to D&D, 3d6, but skills use a percentile base. Your Stealth skill might be 75% for instance. To succeed you would need to roll 75 or less on d100.
+
+The crucial difference from D&D is that there are no classes. Like GURPS you can mix and match how you want your character to develop, your barbarian warrior might have Stealth, and maybe a healing spell and spell to open locks as well as his combat skills.
+
+**Submitted By:** @Sigrunixia
+
+---
+
 **Name:** **[Bunkers and Badasses](https://nerdvanagames.com)**
 
 **License:** _Unknown_. Nerdvana and Gearbox are figuring out how they want to handle community content, but they are most certainly not OGL.
