@@ -11,6 +11,12 @@ Some of them are limited to SRD or OGL formats. However, they provide a great st
 
 **Submitted By**: @ProStashio
 
+**Name**: **[SlyFlourish's Lazy GM's Resource Document](https://github.com/crit-tech/LGMRD/)**
+
+**Summary**: Get the best of Slyflourish's content, ready to go in `.json` or `markdown`.
+
+**Submitted By**: @Deezy
+
 ## Dungeons and Dragons
 
 ### 5E
