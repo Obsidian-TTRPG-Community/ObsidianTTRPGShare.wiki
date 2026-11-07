@@ -49,6 +49,14 @@ Really, just get them, don't make me sing a song to you over discord.
 
 **Submitted By**: @Sigrunixia
 
+**Name**: **[DM Kit Sync](https://github.com/emanuele-moricci/dm-kit_obsidian-sync)** by **[Emanuele Moricci](https://github.com/emanuele-moricci)**
+
+**Summary**: Sends the notes you pick from your vault to DM Kit, a free campaign manager for Dungeon Masters. Sync is one-way and manual: you choose the notes, review what will be sent, and sync. Nothing else leaves your vault. Desktop only, needs Obsidian 1.11.4 or newer.
+
+**Application**: Keep prepping in Obsidian and use the same notes at the table. Synced notes show up in DM Kit's notes library, where they can be linked to NPCs, statblocks and initiative tracker rows. DM Kit also has an optional text-only "Ask your notes" feature that answers only from your notes and links the source note. It is off unless you use it. Needs a free DM Kit account and a connection string from the app (Notes Memory → Add notes → Sync with an App).
+
+**Submitted By**: @emanuele-moricci
+
 - Templater
 
 ## Maps
